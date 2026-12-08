@@ -1,0 +1,45 @@
+Question 1: Describe any three apps you created in class.
+
+1. Movie App
+• Axios: Fetched movie data from an external API.
+• useState: Stored and updated the movie data.
+• useEffect: Loaded movies automatically when the app opened.
+• Search & Filter: Allowed users to find movies by title.
+• Debouncing: Delayed search requests while typing to boost performance.
+• Pagination: Split movies into separate pages.
+• Infinite Scroll: Loaded more movies automatically as the user scrolled down.
+
+2. Image Carousel
+• Swiper & SwiperSlide: Built the main slider and displayed each image as a slide.
+• Navigation: Added "Next" and "Previous" buttons.
+• Pagination: Added slide indicators (dots) to track progress.
+• Autoplay & Loop: Made slides change automatically and repeat continuously.
+• Props: Passed imageUrls from the parent component.
+• map(): Dynamically rendered all images from the array.
+
+3. Inventory App
+• Variables, Arrays & Objects: Stored single values, lists of items, and grouped item details (key-value pairs).
+• Functions & Arrow Functions: Wrote clean, reusable blocks of code.
+• Loops & Callbacks: Repeated tasks and passed functions as arguments to other functions.
+• Array Methods: Used push() to add items and forEach() to iterate through them.
+• Type Conversion: Used parseInt() to convert text inputs into numbers.
+
+Question 2: Explain the purpose (utilization) of the following concepts.
+
+1. Routing
+• Purpose: Navigates between different pages/components smoothly.
+• Benefits: Gives each page a unique URL, prevents full-page reloads, and keeps the app organized.
+
+2. Global State Management
+• Purpose: Shares and updates common data across multiple components easily.
+• Benefits: Eliminates prop drilling (passing data through unnecessary layers).
+• Example (Zustand): A lightweight React library used to manage global state with minimal code.
+
+3. API (Application Programming Interface)
+• Purpose: Connects the frontend interface to the backend server.
+• Benefits: Fetches data from a server, sends data to a server, and exchanges information between apps.
+
+4. Pagination
+• Purpose: Splits large amounts of data into smaller, numbered pages.
+• Benefits: Reduces loading time, improves app performance, and makes data easier to browse.
+
